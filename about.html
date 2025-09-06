@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <title>The Daily Grind - Our Story</title>
+  <meta name='description' content='Learn the story behind The Daily Grind, our passion for coffee, and the people who bring it to life.'>
+  <link href='https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Inter:wght@400;600;700&display=swap' rel='stylesheet'>
+  <script src='https://cdn.tailwindcss.com'></script>
+  <script>
+    tailwind.config = {
+      theme: { fontFamily: { display: ['Lora','serif'], body: ['Inter','system-ui','sans-serif'] } }
+    }
+  </script>
+</head>
+<body class='bg-[#6B4F4B] text-[#1f2937]'>
+  <header class='bg-[#6B4F4B] text-white'>
+    <div class='container mx-auto px-4 py-4 flex items-center justify-between'>
+      <div class='flex items-center gap-2'>
+        <span class='text-2xl font-display tracking-tight'>The Daily Grind</span>
+      </div>
+      <nav class='hidden md:flex space-x-6'>
+        <a href='index.html' class='hover:opacity-90'>Home</a>
+        <a href='about.html' class='hover:opacity-90'>Our Story</a>
+        <a href='contact.html' class='hover:opacity-90'>Visit Us</a>
+      </nav>
+      <button class='md:hidden' aria-label='Open menu' onclick='toggleMenu()'>
+        <svg width='24' height='24' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
+          <path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 6h16M4 12h16M4 18h16'/>
+        </svg>
+      </button>
+    </div>
+    <div id='mobile-menu' class='md:hidden hidden bg-[#6B4F4B]'>
+      <a href='index.html' class='block px-4 py-2 border-t border-[#7b5e4e]'>Home</a>
+      <a href='about.html' class='block px-4 py-2 border-t border-[#7b5e4e]'>Our Story</a>
+      <a href='contact.html' class='block px-4 py-2 border-t border-[#7b5e4e]'>Visit Us</a>
+    </div>
+  </header>
+
+  <main>
+    <section class='relative min-h-screen bg-center bg-cover' style="background-image:url('https://images.pexels.com/photos/6166822/pexels-photo-6166822.jpeg?auto=compress&cs=tinysrgb&h=650&w=940')">
+      <div class='absolute inset-0 bg-black/60'></div>
+      <div class='relative z-10 container mx-auto px-4 h-full flex items-center justify-center'>
+        <div class='text-center text-white py-40'>
+          <h1 class='text-4xl md:text-5xl font-display mb-4'>Our Story</h1>
+          <p class='max-w-2xl mx-auto font-body text-lg'>From a shared passion for quality coffee to a community hub, The Daily Grind is built on warmth, craft, and connection.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class='py-20 bg-[#F5F5F5] text-[#1f2937]'>
+      <div class='container mx-auto px-4'>
+        <div class='flex flex-col md:flex-row items-center gap-6'>
+          <img src="https://pixabay.com/get/g868fe10be5365f45cdaa59979a79996e0accca2ed34b1012104b49035a9d1546d03c623f07b69d6b01d136c3989921810a4b4b9bd629631cf15bd365a3ed3d08_640.jpg" alt='Founders smiling behind a coffee bar' class='w-full md:w-1/2 rounded-lg shadow-md' />
+          <div class='md:w-1/2'>
+            <h2 class='font-display text-3xl mb-4'>Meet the Team Behind The Daily Grind</h2>
+            <p class='font-body text-lg mb-4'>The Daily Grind was born from a simple idea: coffee that sparks conversations, served in a space that feels like a warm embrace. Our founders grew up in the local community and built a cafe that reflects that sense of belonging.</p>
+            <p class='font-body text-lg'>We believe in ethical sourcing, meticulous craft, and a welcoming atmosphere for everyone—whether you’re grabbing a quick latte or settling in for a longer chat with friends.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class='bg-[#6B4F4B] text-white'>
+    <div class='container mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-3 gap-8'>
+      <div>
+        <h4 class='font-display text-xl mb-2'>The Daily Grind</h4>
+        <p class='font-body text-sm'>Passion for coffee. Community at heart.</p>
+      </div>
+      <div>
+        <h5 class='font-display text-lg mb-2'>Quick Links</h5>
+        <ul class='list-none p-0 space-y-2'>
+          <li><a href='index.html' class='hover:underline'>Home</a></li>
+          <li><a href='about.html' class='hover:underline'>Our Story</a></li>
+          <li><a href='contact.html' class='hover:underline'>Visit Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class='font-display text-lg mb-2'>Newsletter</h5>
+        <p class='font-body text-sm mb-2'>Receive updates on seasonal brews and events.</p>
+        <form class='flex'>
+          <input aria-label='Email address' type='email' placeholder='Email address' class='w-full px-3 py-2 rounded-l-md text-black'/>
+          <button type='submit' class='bg-[#D97706] px-4 py-2 rounded-r-md'>Go</button>
+        </form>
+      </div>
+    </div>
+    <div class='border-t border-[#7b5e4e] py-4 text-center text-sm'>© 2025 The Daily Grind. All rights reserved.</div>
+  </footer>
+
+  <script>
+    function toggleMenu(){
+      const m = document.getElementById('mobile-menu');
+      if(m){ m.classList.toggle('hidden'); }
+    }
+  </script>
+</body>
+</html>
