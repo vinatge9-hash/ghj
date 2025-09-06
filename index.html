@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <title>The Daily Grind - Cozy Coffee Shop</title>
+  <meta name='description' content='A warm, modern coffee shop experience focused on community, quality coffee, and inviting atmosphere.'>
+  <link href='https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Inter:wght@400;600;700&display=swap' rel='stylesheet'>
+  <script src='https://cdn.tailwindcss.com'></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        fontFamily: {
+          display: ['Lora', 'serif'], // Headings
+          body: ['Inter', 'system-ui', 'sans-serif'] // Body
+        }
+      }
+    }
+  </script>
+</head>
+<body class='bg-[#6B4F4B] text-[#1f2937]'>
+  <!-- Header / Navigation -->
+  <header class='bg-[#6B4F4B] text-white'>
+    <div class='container mx-auto px-4 py-4 flex items-center justify-between'>
+      <div class='flex items-center gap-2'>
+        <span class='text-2xl font-display tracking-tight'>The Daily Grind</span>
+      </div>
+      <nav class='hidden md:flex space-x-6'>
+        <a href='index.html' class='hover:opacity-90'>Home</a>
+        <a href='about.html' class='hover:opacity-90'>Our Story</a>
+        <a href='contact.html' class='hover:opacity-90'>Visit Us</a>
+      </nav>
+      <button class='md:hidden text-white' aria-label='Open menu' onclick='toggleMenu()'>
+        <svg width='24' height='24' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
+          <path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 6h16M4 12h16M4 18h16'/>
+        </svg>
+      </button>
+    </div>
+    <div id='mobile-menu' class='md:hidden hidden bg-[#6B4F4B]'>
+      <a href='index.html' class='block px-4 py-2 border-t border-[#7b5e4e]'>Home</a>
+      <a href='about.html' class='block px-4 py-2 border-t border-[#7b5e4e]'>Our Story</a>
+      <a href='contact.html' class='block px-4 py-2 border-t border-[#7b5e4e]'>Visit Us</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class='relative min-h-screen bg-center bg-cover' style="background-image:url('https://images.unsplash.com/photo-1590184884124-87fa6fc190e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODkyNDZ8MHwxfHNlYXJjaHw3fHxhJTIwY296eSUyQyUyMHJ1c3RpYyUyMGNvZmZlZSUyMHNob3AlMjBpbnRlcmlvciUyMHdpdGglMjBsb3clMjBsaWdodCUyMGFuZCUyMHN0ZWFtJTIwcmlzaW5nJTIwZnJvbSUyMGElMjBjdXB8ZW58MHwwfHx8MTc1NzE2MTU0OHww&ixlib=rb-4.1.0&q=80&w=1080')">
+    <div class='absolute inset-0 bg-black/60'></div>
+    <div class='relative z-10 container mx-auto px-4 h-full flex items-center justify-center'>
+      <div class='text-center max-w-2xl py-20'>
+        <h1 class='text-4xl md:text-6xl font-display text-white leading-tight'>Your Daily Ritual,<br><span class='text-[#D97706]'>Perfected</span></h1>
+        <p class='mt-6 text-white text-lg md:text-xl font-body max-w-3xl'>We craft moments of connection with every cup. A cozy, modern space where quality coffee and community meet.</p>
+        <div class='mt-8 flex flex-wrap justify-center gap-4'>
+          <a href='#menu' class='bg-[#D97706] text-white px-6 py-3 rounded-md shadow hover:bg-[#bd6a0a]'>View Our Menu</a>
+          <a href='about.html' class='border-2 border-[#D97706] text-white px-6 py-3 rounded-md hover:bg-white/10'>Our Story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Drinks -->
+  <section id='menu' class='py-20 bg-[#F5F5F5] text-[#1f2937]'>
+    <div class='container mx-auto px-4'>
+      <h2 class='text-3xl font-display mb-8'>Featured Drinks</h2>
+      <div class='grid grid-cols-1 md:grid-cols-3 gap-6'>
+        <!-- Drink 1 -->
+        <article class='bg-white rounded-lg shadow-md overflow-hidden'>
+          <img src="https://images.unsplash.com/photo-1717362979700-8210d654f8ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODkyNDZ8MHwxfHNlYXJjaHwxfHxhJTIwY2xvc2UtdXAlMjBvZiUyMGElMjBsYXR0ZSUyMHdpdGglMjBkZXRhaWxlZCUyMGZvYW0lMjBhcnR8ZW58MHwwfHx8MTc1NzE2MTU0OXww&ixlib=rb-4.1.0&q=80&w=1080" alt='Latte foam art' class='w-full h-64 object-cover'>
+          <div class='p-4'>
+            <h3 class='font-display text-xl mb-1'>Caramel Macchiato</h3>
+            <p class='font-body text-sm text-gray-700'>Espresso, steamed milk, vanilla, and a drizzle of caramel.</p>
+          </div>
+        </article>
+        <!-- Drink 2 -->
+        <article class='bg-white rounded-lg shadow-md overflow-hidden'>
+          <img src="https://images.pexels.com/photos/2251755/pexels-photo-2251755.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt='Latte foam art' class='w-full h-64 object-cover'>
+          <div class='p-4'>
+            <h3 class='font-display text-xl mb-1'>Vanilla Lavender Latte</h3>
+            <p class='font-body text-sm text-gray-700'>Creamy milk, vanilla bean, and a whisper of lavender.</p>
+          </div>
+        </article>
+        <!-- Drink 3 -->
+        <article class='bg-white rounded-lg shadow-md overflow-hidden'>
+          <img src="https://images.unsplash.com/photo-1755567395390-c39f8e252936?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODkyNDZ8MHwxfHNlYXJjaHwzfHxhJTIwY2xvc2UtdXAlMjBvZiUyMGElMjBsYXR0ZSUyMHdpdGglMjBkZXRhaWxlZCUyMGZvYW0lMjBhcnR8ZW58MHwwfHx8MTc1NzE2MTU0OXww&ixlib=rb-4.1.0&q=80&w=1080" alt='Latte foam art' class='w-full h-64 object-cover'>
+          <div class='p-4'>
+            <h3 class='font-display text-xl mb-1'>Cold Brew Nitro</h3>
+            <p class='font-body text-sm text-gray-700'>Smooth, creamy nitro cold brew served on ice.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class='py-20 bg-white text-[#1f2937]'>
+    <div class='container mx-auto px-4'>
+      <h2 class='text-3xl font-display mb-8'>What Our Guests Say</h2>
+      <div class='grid grid-cols-1 md:grid-cols-3 gap-6'>
+        <blockquote class='bg-[#F5F5F5] p-6 rounded-lg'>
+          <p class='font-body'>"Cozy atmosphere and consistently stellar coffee. The Daily Grind feels like home."</p>
+          <footer class='mt-2 text-sm'>— Priya R.</footer>
+        </blockquote>
+        <blockquote class='bg-[#F5F5F5] p-6 rounded-lg'>
+          <p class='font-body'>"The staff remember your favorite order. Great for a quick work session or a quiet break."</p>
+          <footer class='mt-2 text-sm'>— Arvind K.</footer>
+        </blockquote>
+        <blockquote class='bg-[#F5F5F5] p-6 rounded-lg'>
+          <p class='font-body'>"Delicious drinks and a welcoming space. Highly recommend the caramel macchiato."</p>
+          <footer class='mt-2 text-sm'>— Neha S.</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class='bg-[#6B4F4B] text-white'>
+    <div class='container mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-3 gap-8'>
+      <div>
+        <h4 class='font-display text-xl mb-2'>The Daily Grind</h4>
+        <p class='font-body text-sm'>789 Coffee Avenue, Nadargul, Telangana, India</p>
+      </div>
+      <div>
+        <h5 class='font-display text-lg mb-2'>Quick Links</h5>
+        <ul class='list-none p-0 space-y-2'>
+          <li><a href='index.html' class='hover:underline'>Home</a></li>
+          <li><a href='about.html' class='hover:underline'>Our Story</a></li>
+          <li><a href='contact.html' class='hover:underline'>Visit Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class='font-display text-lg mb-2'>Newsletter</h5>
+        <p class='font-body text-sm mb-2'>Get updates on our seasonal brews and events.</p>
+        <form class='flex'>
+          <input aria-label='Email address' type='email' placeholder='Email address' class='w-full px-3 py-2 rounded-l-md text-black'/>
+          <button type='submit' class='bg-[#D97706] px-4 py-2 rounded-r-md'>Go</button>
+        </form>
+      </div>
+    </div>
+    <div class='border-t border-[#7b5e4e] py-4 text-center text-sm'>© 2025 The Daily Grind. All rights reserved.</div>
+  </footer>
+
+  <script>
+    function toggleMenu(){
+      const m = document.getElementById('mobile-menu');
+      if(m){ m.classList.toggle('hidden'); }
+    }
+    // Simple reveal on load for a subtle fade-in
+    window.addEventListener('load', () => {
+      document.querySelectorAll('.container, section').forEach(el => {
+        el.classList.add('opacity-0');
+        setTimeout(() => el.classList.remove('opacity-0'), 50);
+        el.style.transition = 'opacity 0.8s ease-out';
+        el.style.opacity = 1;
+      });
+    });
+  </script>
+</body>
+</html>
