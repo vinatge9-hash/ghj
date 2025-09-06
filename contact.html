@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <title>The Daily Grind - Visit Us</title>
+  <meta name='description' content='Find us at 789 Coffee Avenue, Nadargul. Get directions, hours, and a quick contact form to reach us.'>
+  <link href='https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Inter:wght@400;600;700&display=swap' rel='stylesheet'>
+  <script src='https://cdn.tailwindcss.com'></script>
+  <script>
+    tailwind.config = {
+      theme: { fontFamily: { display: ['Lora','serif'], body: ['Inter','system-ui','sans-serif'] } }
+    }
+  </script>
+</head>
+<body class='bg-[#6B4F4B] text-[#1f2937]'>
+  <header class='bg-[#6B4F4B] text-white'>
+    <div class='container mx-auto px-4 py-4 flex items-center justify-between'>
+      <div class='flex items-center gap-2'>
+        <span class='text-2xl font-display tracking-tight'>The Daily Grind</span>
+      </div>
+      <nav class='hidden md:flex space-x-6'>
+        <a href='index.html' class='hover:opacity-90'>Home</a>
+        <a href='about.html' class='hover:opacity-90'>Our Story</a>
+        <a href='contact.html' class='hover:opacity-90'>Visit Us</a>
+      </nav>
+      <button class='md:hidden' aria-label='Open menu' onclick='toggleMenu()'>
+        <svg width='24' height='24' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
+          <path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 6h16M4 12h16M4 18h16'/>
+        </svg>
+      </button>
+    </div>
+    <div id='mobile-menu' class='md:hidden hidden bg-[#6B4F4B]'>
+      <a href='index.html' class='block px-4 py-2 border-t border-[#7b5e4e]'>Home</a>
+      <a href='about.html' class='block px-4 py-2 border-t border-[#7b5e4e]'>Our Story</a>
+      <a href='contact.html' class='block px-4 py-2 border-t border-[#7b5e4e]'>Visit Us</a>
+    </div>
+  </header>
+
+  <main class='max-w-4xl mx-auto px-4 py-14'>
+    <section class='bg-[#F5F5F5] rounded-lg p-6 shadow'>
+      <h1 class='font-display text-3xl mb-4'>Visit Us</h1>
+      <p class='font-body mb-4'>We’re excited to welcome you at our cozy cafe in Nadargul. Drop by for a cup of your favorite brew, a quick meeting, or a quiet moment with a book.</p>
+      <div class='grid grid-cols-1 md:grid-cols-2 gap-6'>
+        <div class='p-4 bg-white rounded-lg shadow'>
+          <h2 class='font-display text-xl mb-2'>Address</h2>
+          <p class='font-body'>789 Coffee Avenue, Nadargul, Telangana, India</p>
+        </div>
+        <div class='p-4 bg-white rounded-lg shadow'>
+          <h2 class='font-display text-xl mb-2'>Opening Hours</h2>
+          <p class='font-body'>Mon–Sat: 7:00 AM – 9:00 PM</p>
+          <p class='font-body'>Sun: 8:00 AM – 6:00 PM</p>
+        </div>
+      </div>
+      <div class='mt-6'>
+        <h2 class='font-display text-xl mb-2'>Send Us a Message</h2>
+        <form class='grid grid-cols-1 md:grid-cols-2 gap-4'>
+          <input aria-label='Name' type='text' placeholder='Name' class='p-3 rounded-md border border-gray-300' />
+          <input aria-label='Email' type='email' placeholder='Email' class='p-3 rounded-md border border-gray-300' />
+          <textarea aria-label='Message' placeholder='Message' class='md:col-span-2 p-3 rounded-md border border-gray-300' rows='4'></textarea>
+          <button type='submit' class='md:col-span-2 bg-[#D97706] text-white px-4 py-2 rounded-md'>Submit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class='bg-[#6B4F4B] text-white'>
+    <div class='container mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-3 gap-8'>
+      <div>
+        <h4 class='font-display text-xl mb-2'>The Daily Grind</h4>
+        <p class='font-body text-sm'>Your local cozy coffee shop in Nadargul.</p>
+      </div>
+      <div>
+        <h5 class='font-display text-lg mb-2'>Quick Links</h5>
+        <ul class='list-none p-0 space-y-2'>
+          <li><a href='index.html' class='hover:underline'>Home</a></li>
+          <li><a href='about.html' class='hover:underline'>Our Story</a></li>
+          <li><a href='contact.html' class='hover:underline'>Visit Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class='font-display text-lg mb-2'>Newsletter</h5>
+        <p class='font-body text-sm mb-2'>Get updates on seasonal brews and events.</p>
+        <form class='flex'>
+          <input aria-label='Email address' type='email' placeholder='Email address' class='w-full px-3 py-2 rounded-l-md text-black'/>
+          <button type='submit' class='bg-[#D97706] px-4 py-2 rounded-r-md'>Go</button>
+        </form>
+      </div>
+    </div>
+    <div class='border-t border-[#7b5e4e] py-4 text-center text-sm'>© 2025 The Daily Grind. All rights reserved.</div>
+  </footer>
+
+  <script>
+    function toggleMenu(){
+      const m = document.getElementById('mobile-menu');
+      if(m){ m.classList.toggle('hidden'); }
+    }
+  </script>
+</body>
+</html>
